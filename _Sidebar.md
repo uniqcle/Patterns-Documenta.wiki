@@ -17,7 +17,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary> Структурные паттерны</summary> 
 
 - [```Мост (Bridge)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Bridge)
@@ -29,8 +29,8 @@
 </details>
 
 
-<details>
-<summary open> Поведенческие паттерны</summary> 
+<details open>
+<summary> Поведенческие паттерны</summary> 
 
 - [```Цепочка вызовов (Chain of Commands)```](https://github.com/uniqcle/JavaScript/wiki/ts-Chain-of-Commands)
 - [```Медиатор (Mediator)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Mediator)
